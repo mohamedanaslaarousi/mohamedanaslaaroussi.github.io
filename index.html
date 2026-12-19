@@ -840,12 +840,12 @@ svg { stroke: currentColor; }
   </div>
   <div class="mobile-menu" id="mobileMenu" hidden>
     <nav class="wrap" aria-label="Navigation mobile">
-      <a href="#accueil" data-route="accueil">Accueil <span>~/</span></a>
-      <a href="#projets" data-route="projets">Projets <span>~/projets</span></a>
-      <a href="#ensat" data-route="ensat">ENSAT : refonte &amp; audit <span>~/ensat</span></a>
-      <a href="#cv" data-route="cv">Curriculum Vitae <span>~/cv</span></a>
-      <a href="#competences" data-route="competences">Compétences <span>~/competences</span></a>
-      <a href="#contact" data-route="contact">Contact <span>~/contact</span></a>
+      <a href="#accueil" data-route="accueil">Accueil</a>
+      <a href="#projets" data-route="projets">Projets</a>
+      <a href="#ensat" data-route="ensat">ENSAT : refonte &amp; audit</a>
+      <a href="#cv" data-route="cv">Curriculum Vitae</a>
+      <a href="#competences" data-route="competences">Compétences</a>
+      <a href="#contact" data-route="contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -887,7 +887,6 @@ svg { stroke: currentColor; }
     <div class="wrap section">
       <div class="section-head">
         <div>
-          <span class="eyebrow">~/projets --selection</span>
           <h2>Travaux sélectionnés</h2>
           <p>Trois réalisations qui résument mon profil : l'infrastructure réseau, la sécurité applicative et la programmation bas niveau.</p>
         </div>
@@ -899,7 +898,6 @@ svg { stroke: currentColor; }
     <div class="wrap section" style="padding-top:56px">
       <div class="callout">
         <div>
-          <span class="eyebrow">~/ensat --nouveau</span>
           <h3>Refonte et audit du site de l'ENSA Tanger</h3>
           <p>Une maquette d'un site plus clair et plus moderne pour mon école, accompagnée d'un audit du site actuel avec ses points forts et ses points faibles.</p>
         </div>
@@ -910,7 +908,6 @@ svg { stroke: currentColor; }
     <div class="wrap section">
       <div class="section-head">
         <div>
-          <span class="eyebrow">~/parcours</span>
           <h2>Parcours</h2>
           <p>Une formation d'ingénieur spécialisée en cybersécurité, complétée par un laboratoire personnel et un engagement associatif.</p>
         </div>
@@ -964,7 +961,6 @@ svg { stroke: currentColor; }
 
     <div class="band">
       <div class="wrap">
-        <span class="eyebrow">~/objectif</span>
         <h2>Ce que je recherche</h2>
         <p class="lead">Un stage en cybersécurité ou en réseaux au sein d'une entreprise où je peux apprendre auprès d'équipes expérimentées et contribuer rapidement à des missions concrètes.</p>
         <div class="seek-grid">
@@ -1004,7 +1000,6 @@ svg { stroke: currentColor; }
   <!-- ===================== PROJETS ===================== -->
   <section class="view" id="view-projets" data-route="projets" aria-label="Projets" hidden>
     <div class="wrap page-head">
-      <span class="eyebrow">~/projets</span>
       <h1>Projets techniques</h1>
       <p>Réseaux, systèmes, sécurité offensive et programmation bas niveau. Chaque projet présente le contexte, ce que j'ai réalisé et un extrait des commandes utilisées.</p>
     </div>
@@ -1017,7 +1012,6 @@ svg { stroke: currentColor; }
   <!-- ===================== ENSAT : REFONTE + AUDIT ===================== -->
   <section class="view" id="view-ensat" data-route="ensat" aria-label="ENSA Tanger : refonte et audit" hidden>
     <div class="wrap page-head">
-      <span class="eyebrow">~/ensat</span>
       <h1>ENSA Tanger : refonte &amp; audit</h1>
       <p>Une proposition de site plus clair pour mon école, et l'analyse du site actuel : ce qui fonctionne bien, ce qui peut être amélioré.</p>
       <div class="ens-tabs">
@@ -1035,7 +1029,6 @@ svg { stroke: currentColor; }
       <div class="ens-section" id="ens-maquette">
         <div class="section-head">
           <div>
-            <span class="eyebrow">~/ensat/maquette</span>
             <h2>Une page d'accueil plus claire</h2>
             <p>Un menu plus court, une action « Candidater » visible dès l'arrivée, des accès rapides vers ce que cherchent les étudiants, et des actualités classées par catégorie.</p>
           </div>
@@ -1138,7 +1131,6 @@ svg { stroke: currentColor; }
       <div class="ens-section" id="ens-audit">
         <div class="section-head">
           <div>
-            <span class="eyebrow">~/ensat/audit</span>
             <h2>Audit du site actuel</h2>
             <p>Analyse du site <strong>ensat.ac.ma</strong> en tant que visiteur : navigation, lisibilité, contenu et cohérence. Chaque point s'appuie sur ce que j'ai observé.</p>
           </div>
@@ -1190,57 +1182,54 @@ svg { stroke: currentColor; }
             <header><h3>Points faibles</h3><span class="audit-count">8</span></header>
             <ul class="audit-list">
               <li>
-                <h4><svg><use href="#i-close"/></svg>Archives mensuelles interminables<span class="sev h">Élevé</span></h4>
+                <h4><svg><use href="#i-close"/></svg>Archives mensuelles interminables</h4>
                 <p>La colonne latérale liste des dizaines de mois, de décembre 2026 jusqu'à 2020 au moins, sur chaque page. Elle allonge les pages sans rien apporter au visiteur.</p>
                 <span class="ev">Observé : colonne « Archives »</span>
               </li>
               <li>
-                <h4><svg><use href="#i-close"/></svg>Aucun accès direct à l'admission<span class="sev h">Élevé</span></h4>
+                <h4><svg><use href="#i-close"/></svg>Aucun accès direct à l'admission</h4>
                 <p>Le menu ne contient pas d'entrée « Admission » ou « Candidater ». Les procédures d'inscription apparaissent parmi les actualités, alors que « Appels d'offre », destiné aux fournisseurs, a la même importance que « Formations ».</p>
                 <span class="ev">Observé : menu principal et blocs d'actualités</span>
               </li>
               <li>
-                <h4><svg><use href="#i-close"/></svg>Langues mélangées<span class="sev h">Élevé</span></h4>
+                <h4><svg><use href="#i-close"/></svg>Langues mélangées</h4>
                 <p>Le menu change avec la langue choisie, mais les listes d'articles mélangent français, anglais et arabe. Le visiteur ne sait pas toujours dans quelle langue il va lire.</p>
                 <span class="ev">Observé : « Articles récents » et archives</span>
               </li>
               <li>
-                <h4><svg><use href="#i-close"/></svg>Tableaux denses et fond orange marqué<span class="sev m">Moyen</span></h4>
+                <h4><svg><use href="#i-close"/></svg>Tableaux denses et fond orange marqué</h4>
                 <p>Les tableaux de conventions et d'enseignants utilisent des bandes orange saturées, des colonnes étroites et beaucoup de texte, ce qui fatigue la lecture.</p>
                 <span class="ev">Observé : Double diplomation, listes d'enseignants</span>
               </li>
               <li>
-                <h4><svg><use href="#i-close"/></svg>Organigramme sous forme d'image<span class="sev m">Moyen</span></h4>
+                <h4><svg><use href="#i-close"/></svg>Organigramme sous forme d'image</h4>
                 <p>Noms et fonctions sont écrits en très petit dans une image : peu lisibles sur un écran moyen, impossibles à sélectionner, et probablement sans alternative textuelle pour les lecteurs d'écran (à vérifier).</p>
                 <span class="ev">Observé : ENSAT &gt; Structures de gouvernance</span>
               </li>
               <li>
-                <h4><svg><use href="#i-close"/></svg>Sous-menus à trois niveaux au survol<span class="sev m">Moyen</span></h4>
+                <h4><svg><use href="#i-close"/></svg>Sous-menus à trois niveaux au survol</h4>
                 <p>Formations &gt; Formation initiale &gt; Cycle ingénieur s'ouvre en cascade latérale. Ce type de menu est difficile à manier à la souris et encore plus au doigt.</p>
                 <span class="ev">Observé : menu Formations</span>
               </li>
               <li>
-                <h4><svg><use href="#i-close"/></svg>Deux champs de recherche<span class="sev l">Faible</span></h4>
+                <h4><svg><use href="#i-close"/></svg>Deux champs de recherche</h4>
                 <p>Un champ dans l'en-tête et un autre dans la colonne latérale font la même chose et prennent de la place.</p>
                 <span class="ev">Observé : en-tête et barre latérale</span>
               </li>
               <li>
-                <h4><svg><use href="#i-close"/></svg>Annonces sans hiérarchie visible<span class="sev l">Faible</span></h4>
+                <h4><svg><use href="#i-close"/></svg>Annonces sans hiérarchie visible</h4>
                 <p>Les annonces d'accueil utilisent les mêmes icônes génériques, sans date ni catégorie visibles dans ce que j'ai observé. Il est difficile de repérer l'urgent.</p>
                 <span class="ev">Observé : blocs d'actualités de l'accueil</span>
               </li>
             </ul>
           </section>
         </div>
-
-        <p class="nottested"><strong>Non évalué dans cet audit :</strong> affichage sur téléphone, vitesse de chargement, accessibilité mesurée par outil (contrastes, étiquettes, navigation clavier) et sécurité technique. Ces points demandent des outils comme Lighthouse ou WAVE et feront l'objet d'une mise à jour.</p>
       </div>
 
       <!-- ---------- Recommandations ---------- -->
       <div class="ens-section" id="ens-reco">
         <div class="section-head">
           <div>
-            <span class="eyebrow">~/ensat/recommandations</span>
             <h2>Par où commencer</h2>
             <p>Cinq actions classées par impact, de la plus rapide à mettre en place à la plus structurante.</p>
           </div>
@@ -1263,7 +1252,6 @@ svg { stroke: currentColor; }
   <!-- ===================== CV ===================== -->
   <section class="view" id="view-cv" data-route="cv" aria-label="Curriculum Vitae" hidden>
     <div class="wrap page-head">
-      <span class="eyebrow">~/cv</span>
       <h1>Curriculum Vitae</h1>
       <p>Mon CV complet, à consulter directement ici ou à télécharger au format PDF.</p>
     </div>
@@ -1302,7 +1290,6 @@ svg { stroke: currentColor; }
   <!-- ===================== COMPÉTENCES ===================== -->
   <section class="view" id="view-competences" data-route="competences" aria-label="Compétences" hidden>
     <div class="wrap page-head">
-      <span class="eyebrow">~/competences</span>
       <h1>Compétences</h1>
       <p>Les outils et notions que j'utilise en pratique, avec le contexte dans lequel je les ai mis en œuvre.</p>
     </div>
@@ -1409,7 +1396,6 @@ svg { stroke: currentColor; }
   <!-- ===================== CONTACT ===================== -->
   <section class="view" id="view-contact" data-route="contact" aria-label="Contact" hidden>
     <div class="wrap page-head">
-      <span class="eyebrow">~/contact</span>
       <h1>Travaillons ensemble</h1>
       <p>Une offre de stage, un projet ou une question ? Écrivez-moi, je réponds à chaque message.</p>
     </div>
